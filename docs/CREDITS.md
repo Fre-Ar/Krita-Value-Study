@@ -10,5 +10,4 @@ The artwork is separate from the plugin’s software licence.
 
 - [Study input](calling.png) is an uncropped 747 × 768 RGB PNG resized from the 9,770 × 10,039 JPEG. Use this PNG to reproduce the README figures.
 - [Colour, greyscale and grouped views](comparison.png) and [two through five groups](groups.png) use Value Study 1.5.1 at the input PNG’s original size with Edge-aware smoothing and Group means. The comparison panels were resized for presentation after analysis.
-- [Area chart](area.png) shows the plugin’s three-group pie with an explanatory key added for the README.
-- [Panel screenshot](panel.png) shows the plugin docker rendered in a Qt test window. Its appearance can vary with platform and theme.
+- [Panel screenshot](panel.png) shows the plugin docker in Krita. Its appearance can vary with platform and theme.
