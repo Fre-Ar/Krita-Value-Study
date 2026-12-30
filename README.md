@@ -41,16 +41,16 @@ It is not recommended to apply the grouping to images bigger than 2k (it takes 2
     <th>Full histogram</th>
   </tr>
   <tr>
-    <td><img src="docs/histogram.png" width="300"></td>
-    <td><img src="docs/histogram_full.png" width="300"></td>
+    <td><img src="docs/histogram.png" width="400"></td>
+    <td><img src="docs/histogram_full.png" width="400"></td>
   </tr>
   <tr>
     <th>Table</th>
     <th>Pie chart</th>
   </tr>
   <tr>
-    <td><img src="docs/table.png" width="300"></td>
-    <td><img src="docs/pie.png" width="300"></td>
+    <td><img src="docs/table.png" width="400"></td>
+    <td><img src="docs/pie.png" width="400"></td>
   </tr>
 </table>
 
