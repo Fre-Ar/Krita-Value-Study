@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Scripts">
+    <text>Scripts</text>
+    <Action name="adaptive_value_study">
+      <icon></icon>
+      <text>Toggle Value Study Panel</text>
+      <whatsThis>Show or hide the adaptive greyscale study panel</whatsThis>
+      <toolTip>Show or hide Value Study</toolTip>
+      <iconText>Value Study</iconText>
+      <activationFlags>10000</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut>Ctrl+Alt+Shift+V</shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip>Show or hide Value Study</statusTip>
+    </Action>
+    <Action name="adaptive_value_study_toggle">
+      <icon></icon>
+      <text>Toggle Value Study Preview</text>
+      <whatsThis>Toggle grouped values on the canvas</whatsThis>
+      <toolTip>Toggle grouped values on the canvas</toolTip>
+      <iconText>Value Study</iconText>
+      <activationFlags>10000</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut>Ctrl+Alt+V</shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip>Toggle grouped values on the canvas</statusTip>
+    </Action>
+  </Actions>
+</ActionCollection>

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=value_study
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Value Study
+Comment=Value Study 1.5.1 - adaptive grouping docker and verified layer output.

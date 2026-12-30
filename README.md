@@ -1,0 +1,45 @@
+# Value Study for Krita
+
+Perform value grouping studies of artworks programatically into up to 10 different values.
+
+![Original, greyscale and three-group previews of Caravaggio’s The Calling of Saint Matthew](docs/comparison.png)
+
+[Example image](docs/calling.png) · [Credits](docs/CREDITS.md)
+
+## Install
+
+1. Download the **Value-Study** plugin ZIP from **Releases**. Leave it zipped.
+2. In Krita, choose **Tools → Scripts → Import Python Plugin from File** and select the ZIP.
+3. Restart Krita. If needed, enable **Value Study** in **Krita → Preferences → Python Plugin Manager** and restart again.
+
+## Use
+
+Open an image and choose **Settings → Dockers → Value Study** to create a value study of the composite active canvas. By default it starts with **3 groups**. Check any combination of **Original**, **Greyscale** and **Grouped** to compare them side by side. Click **Refresh** after painting to re-run the grouping. 
+It is not recommended to apply the grouping to images bigger than 2k (it takes 2 minutes with an 8k image), so consider a downscaled preview with a **Long edge** of 1000px or less.
+
+| Action | macOS | Windows / Linux |
+|---|---|---|
+| Toggle canvas preview | ⌘⌥V | Ctrl+Alt+V |
+| Toggle panel | ⌘⌥⇧V | Ctrl+Alt+Shift+V |
+
+- **Faster preview** — Uncheck **Original** beside **Long edge** and try **320 px**. 
+- **Distribution** — Switch between **Table**, **Histogram** and **Pie** to see how much of the image each group covers.
+- **Add study layer** — Creates an opaque layer in 8-bit RGB/Alpha documents. Hide it before refreshing.
+
+<details>
+<summary>See 2–5 groups, the panel, and the different ways to display the info (table, bar chart and pie chart)</summary>
+
+![Two through five groups](docs/groups.png)
+![Value Study panel](docs/panel.png)
+![Histogram of the Values](docs/histogram.png)
+![Full Histogram](docs/histogram_full.png)
+![Value Table](docs/tables.png)
+![Pie Chart](docs/pie.png)
+
+</details>
+
+## How it works
+
+The plugin converts visible pixels to greyscale, optionally smooths them, then counts pixels at each brightness level. It chooses boundaries that minimize the squared differences between pixels and their group averages.
+
+**Group means** displays those averages. **Fixed contrast** uses preset greys while keeping the same groups.
