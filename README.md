@@ -27,14 +27,32 @@ It is not recommended to apply the grouping to images bigger than 2k (it takes 2
 - **Add study layer** — Creates an opaque layer in 8-bit RGB/Alpha documents. Hide it before refreshing.
 
 <details>
-<summary>See 2–5 groups, the panel, and the different ways to display the info (table, bar chart and pie chart)</summary>
+<summary>See more examples and display options</summary>
 
 ![Two through five groups](docs/groups.png)
-![Value Study panel](docs/panel.png)
-![Histogram of the Values](docs/histogram.png)
-![Full Histogram](docs/histogram_full.png)
-![Value Table](docs/tables.png)
-![Pie Chart](docs/pie.png)
+
+<p align="center">
+  <img src="docs/panel.png" width="300" alt="Value Study panel">
+</p>
+
+<table align="center">
+  <tr>
+    <th>Grouped histogram</th>
+    <th>Full histogram</th>
+  </tr>
+  <tr>
+    <td><img src="docs/histogram.png" width="300"></td>
+    <td><img src="docs/histogram_full.png" width="300"></td>
+  </tr>
+  <tr>
+    <th>Table</th>
+    <th>Pie chart</th>
+  </tr>
+  <tr>
+    <td><img src="docs/table.png" width="300"></td>
+    <td><img src="docs/pie.png" width="300"></td>
+  </tr>
+</table>
 
 </details>
 
